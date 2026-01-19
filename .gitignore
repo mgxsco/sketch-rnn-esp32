@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.venv/
+*.egg
+
+# ESP-IDF build
+esp32/build/
+esp32/sdkconfig.old
+esp32/.cache/
+
+# Arduino
+*.elf
+*.bin
+
+# Models (large files)
+python/models/*.pt
+python/data/
+
+# Build artifacts
+*.o
+test/test_sketch_rnn
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
